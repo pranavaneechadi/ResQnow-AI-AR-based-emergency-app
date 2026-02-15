@@ -1,0 +1,31 @@
+backend/.env
+
+# Flutter/Dart
+.dart_tool/
+.pub/
+/.packages
+build/
+pubspec.lock
+
+# iOS
+ios/Pods/
+**/ios/Flutter/.last_build_id
+
+# Android
+/android/**/build/
+/android/.gradle/
+/android/local.properties
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment files
+*.env

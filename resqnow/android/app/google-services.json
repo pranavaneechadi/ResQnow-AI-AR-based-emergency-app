@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "58899504396",
+    "project_id": "resqnow-6de67",
+    "storage_bucket": "resqnow-6de67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58899504396:android:395d9008ee12cb5dde3d29",
+        "android_client_info": {
+          "package_name": "com.example.resqnow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "58899504396-5qv5bar14vttrqa8os5jt008pl7bekmt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr2MN7vO54LCk0aw6qODL_xT2OosIkNfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "58899504396-5qv5bar14vttrqa8os5jt008pl7bekmt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58899504396:android:7603cd62ad8dfcb1de3d29",
+        "android_client_info": {
+          "package_name": "com.resqnow.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "58899504396-5qv5bar14vttrqa8os5jt008pl7bekmt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr2MN7vO54LCk0aw6qODL_xT2OosIkNfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "58899504396-5qv5bar14vttrqa8os5jt008pl7bekmt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
